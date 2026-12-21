@@ -44,10 +44,15 @@ export function Footer() {
               <Logo size="footer" />
             </Link>
             <p className="mt-5 text-sm leading-relaxed text-[#bbbbbb]">{site.description}</p>
-            <p className="mt-5 flex items-start gap-2.5 border-t border-white/10 pt-4 text-xs leading-relaxed text-white/70">
+            <a
+              href={site.mapUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mt-5 flex items-start gap-2.5 border-t border-white/10 pt-4 text-xs leading-relaxed text-white/70 transition-colors duration-300 hover:text-gold-light"
+            >
               <MapPinIcon className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold" />
               <span>{site.addressLines.join(', ')}</span>
-            </p>
+            </a>
           </RevealItem>
 
           <RevealItem className="lg:col-span-4">

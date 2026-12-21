@@ -16,17 +16,18 @@ export const site = {
   'Reliable B2B textile manufacturing with quality-focused production, flexible requirements, and direct inquiry support.',
   phone: '+91 9727066872',
   phones: ['+91 9727066872', '+91 9825246646'],
-  email: 'sales@example.com', // placeholder
+  email: 'sales@raishagroup.com',
   addressLines: [
-  'Plot No. 17-20, Anjani Industrial Estate',
-  'Gothan, Surat 394130',
-  'India'],
+  'Raisha Tex',
+  'Plot No. 19, 20 Anjani Ind. Estate, Part 4/B',
+  'Gothan, Surat'],
 
   hours: [
   { day: 'Monday – Saturday', time: '10:00 — 19:00 IST' },
   { day: 'Sunday', time: 'Closed (inquiries answered next working day)' }],
 
-  mapQuery: 'Plot No. 17-20 Anjani Industrial Estate, Gothan, Surat 394130'
+  mapQuery: '21.2781092,72.8663157',
+  mapUrl: 'https://maps.app.goo.gl/z34tsqdcQRpQLGoj6?g_st=com.google.maps.preview.copy'
 };
 
 export const seo = {

@@ -70,6 +70,8 @@ export function ContactSection({
       icon: <MapPinIcon className="h-4 w-4" />,
       label: 'Address',
       value: site.addressLines.join(', '),
+      href: site.mapUrl,
+      external: true,
     },
   ];
 
@@ -238,6 +240,15 @@ export function ContactSection({
                   className="h-full min-h-[260px] w-full border-0"
                   referrerPolicy="no-referrer-when-downgrade"
                 />
+                <a
+                  href={site.mapUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-between border-t border-white/10 px-4 py-2.5 text-xs font-medium text-gold-light transition-colors hover:bg-white/5"
+                >
+                  <span>{site.addressLines.join(', ')}</span>
+                  <span className="shrink-0 underline underline-offset-4">Open in Maps ↗</span>
+                </a>
               </motion.div>
             )}
           </div>
@@ -431,6 +442,15 @@ export function ContactSection({
                   className="h-full min-h-[260px] w-full border-0"
                   referrerPolicy="no-referrer-when-downgrade"
                 />
+                <a
+                  href={site.mapUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-between border-t border-white/10 px-4 py-2.5 text-xs font-medium text-gold-light transition-colors hover:bg-white/5"
+                >
+                  <span>{site.addressLines.join(', ')}</span>
+                  <span className="shrink-0 underline underline-offset-4">Open in Maps ↗</span>
+                </a>
               </motion.div>
             </div>
           )}
